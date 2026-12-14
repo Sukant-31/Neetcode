@@ -22,7 +22,7 @@
 
 ## Repository structure
 
-Solutions are organized by topic folder, then problem ID. Each submission is stored as a separate file:
+Solutions are organized by topic folder, then problem ID. Each submission is stored as a separate file
 
 ```
 <topic-folder>/
@@ -61,7 +61,7 @@ Python For Beginners/python-hello-world/submission-0.py
 
 ## Settings
 
-Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github):
+Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io/profile/github)
 
 - **Auto-commit toggle** — enable or disable automatic commits on submission
 - **Status filter** — sync all submissions or accepted only
